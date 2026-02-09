@@ -1,0 +1,55 @@
+{
+  "lang": "en",
+  "Title": "Blood Pressure Diary",
+  "Summary": "The easiest way to track your blood pressure",
+  "ShortName": "Blood Pressure",
+
+  "AgreementOnStartingApp": "By pressing the button \"Get Started\" you agree with the",
+  "and": "and the",
+  "BackToApp": "Back to App",
+  "BloodPressureDiary": "Blood Pressure Diary",
+  "Demo": "Demo",
+  "Email": "info@bplog.io",
+  "FAQ": "FAQ",
+  "Description": "Blood Pressure Logging App",
+  "Documentation": "Documentation",
+  "Help": "Help",
+  "InstallingBloodPressureDiary": "Installing Blood Pressure Diary",
+  "LoggingInBloodPressureDiary": "Logging In",
+  "Login": "Log In",
+  "LoadingBloodPressureDiary": "Loading Blood Pressure Diary",
+  "MainPage": "Main page",
+  "NeedToEnableJavascript": "You need to enable JavaScript to run this app",
+  "PrivacyPolicy": "Privacy Policy",
+  "PrivacyPolicyAgreedWith": "Privacy Policy",
+  "QuickStart": "Quick Start",
+  "Start": "Get Started",
+  "StartInOnboarding": "Get Started Now",
+  "TermsOfUse": "Terms of Use",
+  "TermsOfUseAgreedWith": "Terms of Use",
+  "UsersGuide": "User's Guide",
+  "Feature": {
+    "SimpleInput": "Simple input of blood pressure readings",
+    "Charts": "Charts",
+    "AmPmDiary": "AM/PM Diary",
+    "Export": "Export to PDF and CSV formats",
+    "Series": "Support of measurement series",
+    "HistoricalInput": "Historical input made easy",
+    "Onboarding": "Quick Start"
+  },
+  "FeatureDesc": {
+    "SimpleInput": "You only need to press seven digit keys to input a blood pressure reading:",
+    "Charts": "There are six different charts to monitor and analyze the blood pressure.",
+    "AmPmDiary": "An AM/PM measurements diary can be generated automatically",
+    "Export": "You can export all the data to a PDF document for printing or sharing, and to a CSV file for backing up.",
+    "Series": "The app supports measurement series to improve accuracy by using either the lowest values or the average from multiple readings.",
+    "HistoricalInput": "You can set up a measurement schedule to easily input past measurements.",
+    "Onboarding": "The app doesn't require registration. It's available on mobile, tablets and desktops."
+  },
+  "Error": {
+    "LoginLinkNotFound": "The link has already been used or invalid",
+    "LoginLinkUsed": "The link has already been used",
+    "LoginLinkExpired": "The link has expired",
+    "LoginLinkMalformed": "The link is malformed"
+  }
+}

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{Title}}</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      font-size: 16px;
+      line-height: 1.45;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav {
+      padding: 15px 12px;
+      background-color: #eee;
+    }
+
+    nav > a {
+      color: gray;
+      background-color: #f8f8f8;
+      text-decoration: none;
+      border: 1px solid gray;
+      border-radius: 3px;
+      padding: 3px 6px;
+    }
+
+    nav > a:before {
+      content: url("/icons/caret-left.svg");
+      width: 16px;
+      height: 16px;
+      display: inline-block;
+      transform: translate(-4px, 4px);
+    }
+
+    article {
+      padding: 0 12px;
+    }
+
+    h1, h2, h3, h4 {
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: normal;
+      margin-block-start: 2em;
+      margin-block-end: 0.5em;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: normal;
+      margin-block-start: 1.2em;
+      margin-block-end: 0.4em;
+    }
+
+    h4 {
+      font-size: 19px;
+      font-weight: normal;
+      margin-block-start: 1em;
+      margin-block-end: 0.3em;
+    }
+
+    p {
+      margin-block-start: 0.4em;
+      margin-block-end: 0.5em;
+      text-wrap: pretty;
+    }
+
+    ul {
+      margin-block-start: -0.3em;
+      margin-block-end: 0.1em;
+      padding-inline-start: 30px;
+    }
+
+    dl {
+    }
+
+    dt {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-block-start: 1.8rem;
+      margin-block-end: 0.45rem;
+    }
+
+    dd {
+      font-size: 1rem;
+      margin-inline-start: 0;
+    }
+
+    dd img
+    {
+      transform: translateY(2px);
+    }
+
+    dd svg
+    {
+      transform: translateY(5px);
+      color: #333333;
+    }
+
+    p img {
+      transform: translateY(-1px);
+      vertical-align: middle;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+    a {
+      color: #1e5cb3;
+    }
+
+    .subtle {
+      color: gray;
+    }
+
+    .table-of-contents ul {
+      margin-block-start: 0;
+    }
+
+    @media screen and (max-width: 480px) {
+      .non-mobile {
+        display: none;
+      }
+
+      .mobile {
+        display: initial;
+      }
+    }
+
+    @media screen and (min-width: 481px) and (max-width: 1024px) {
+      .mobile {
+        display: none;
+      }
+
+      .tablet {
+        display: initial;
+      }
+    }
+
+    @media screen and (min-width: 1025px) {
+      nav {
+        display: none;
+      }
+
+      p {
+        max-width: 100ch;
+      }
+
+      li {
+        max-width: 100ch;
+      }
+
+      .tablet,
+      .mobile
+      {
+        display: none;
+      }
+
+      .desktop {
+        display: initial;
+      }
+    }
+
+    .iphone {
+      display: none;
+    }
+
+    .ipad {
+      display: none;
+    }
+
+    .ios {
+      display: none;
+    }
+
+    .iphone + dd {
+      display: none;
+    }
+
+    .ipad + dd {
+      display: none;
+    }
+
+    .ios + dd {
+      display: none;
+    }
+  </style>
+  <script>
+    function isIosDevice(device) {
+      if (typeof window === `undefined` || typeof navigator === `undefined`) return false
+      return new RegExp(device, 'i').test(navigator.userAgent)
+    }
+
+    function isIphone() {
+      return isIosDevice('iPhone')
+    }
+
+    function isIpad() {
+      return isIosDevice('iPad')
+    }
+
+    function discoverAppleDevices() {
+      const [iPhone, iPad] = [isIphone(), isIpad()]
+      const iOS = iPhone || iPad
+      const selectors = Object.entries({iPhone, iPad, iOS}).
+        filter(([,detected]) => detected).
+        map(([device]) => `.${device.toLowerCase()}`)
+      if (selectors.length > 0) {
+        for (const rule of document.styleSheets[0].cssRules) {
+          for (const selector of selectors) {
+            if (rule.selectorText?.includes(selector)) {
+              rule.style.display = rule.selectorText === selector ? 'initial' : 'block'
+            }
+          }
+        }
+      }
+    }
+    discoverAppleDevices()
+  </script>
+  {{analytics}}
+</head>
+<body>
+{{Navigation}}
+<article>
+  {{Content}}
+</article>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="mobile-web-app-capable" content="yes"/>
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="{{Description}}"/>
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+    <title>{{Title}}</title>
+    <link rel="stylesheet" href="/reset.css">
+    <link rel="stylesheet" href="/index.css">
+    <script src="/start.js"></script>
+    <script type="module" async src="src/index.js"></script>
+    {{analytics}}
+  </head>
+  <body>
+    <div id="error-link-not-found" style="display: none" class="link-error">{{Error.LoginLinkNotFound}}</div>
+    <div id="error-link-used" style="display: none" class="link-error">{{Error.LoginLinkUsed}}</div>
+    <div id="error-link-expired" style="display: none" class="link-error">{{Error.LoginLinkExpired}}</div>
+    <div id="error-link-malformed" style="display: none" class="link-error">{{Error.LoginLinkMalformed}}</div>
+    <div id="info"></div>
+    <div id="installing-on-home-screen" style="display: none">{{InstallingBloodPressureDiary}}...</div>
+    <div id="logging-in-screen" style="display: none">{{LoggingInBloodPressureDiary}}...</div>
+
+    <div id="landing-header" class="block" style="display: none;">
+      <nav class="block-content">
+        <div class="nav-left">
+          <a class="doc-link" href="/{{lang}}/doc/users-guide.html" target="_self">
+            {{Documentation}}
+          </a>
+          <a class="demo-link" href="/demo">
+            {{Demo}}
+          </a>
+        </div>
+        <a class="login-link" href="/login">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 256 256"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm0,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48ZM200,40H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-64,72V144a8,8,0,0,1,16,0v32a8,8,0,0,1-16,0Zm80-16a8,8,0,0,1-8,8H184v40a8,8,0,0,1-8,8H144a8,8,0,0,1,0-16h24V144a8,8,0,0,1,16,0v8h24A8,8,0,0,1,216,160Zm0,32v16a8,8,0,0,1-16,0V192a8,8,0,0,1,16,0Z"></path>
+          </svg>{{Login}}
+        </a>
+      </nav>
+      <div class="block-content hero">
+        <h1>
+          {{BloodPressureDiary}}
+          <div class="summary">{{Summary}}</div>
+        </h1>
+      </div>
+
+      <div id="start-section" class="block-content start-section">
+        <a id="start-button" class="start-button" href="/start">
+          <span id="start-label">{{Start}}</span>
+          <span id="back-to-app-label">{{BackToApp}}</span>
+        </a>
+      </div>
+    </div>
+    <noscript>{{NeedToEnableJavascript}}</noscript>
+    <div id="root">
+      <div id="loading-app" class="loading-app">{{LoadingBloodPressureDiary}}...</div>
+    </div>
+
+    <div id="landing-content" style="display: none">
+      <div class="block agreement-on-start bg-gradient-gray">
+        <div id="agreement-block" class="block-content">
+          {{AgreementOnStartingApp}} <a href="{{lang}}/legal/terms-of-use.html" target="_self">{{TermsOfUseAgreedWith}}</a> {{and}} <a href="{{lang}}/legal/privacy-policy.html" target="_self">{{PrivacyPolicyAgreedWith}}</a>
+        </div>
+      </div>
+
+      <div class="block main-image">
+        <div class="block-content">
+          <picture>
+            <source media="(max-width: 480px)" data-srcset="images/mobile/main.avif" width="960" type="image/avif"/>
+            <source media="(max-width: 480px)" data-srcset="images/mobile/main.webp" width="960" type="image/webp"/>
+            <source media="(max-width: 480px)" data-srcset="images/mobile/main.png" width="960"/>
+            <source data-srcset="images/main.avif" type="image/avif"/>
+            <source data-srcset="images/main.webp" type="image/webp"/>
+            <img data-src="images/main.png" width="960" height="680" alt="{{MainPage}}" fetchpriority="high"/>
+          </picture>
+        </div>
+      </div>
+
+      <div class="landing-section block bg-blue section-simple-input">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.SimpleInput}}</h2>
+            <div class="description">
+              <p>{{FeatureDesc.SimpleInput}}
+                <div class="digit-seq">
+
+                </div>
+                <span class="digit-key">1</span>
+                <span class="digit-key">2</span>
+                <span class="digit-key">0</span>
+                <span class="digit-space"> </span>
+                <span class="digit-key">8</span>
+                <span class="digit-key">0</span>
+                <span class="digit-space"> </span>
+                <span class="digit-key">6</span>
+                <span class="digit-key">0</span>
+              </p>
+            </div>
+          </div>
+          <div class="section-image narrow">
+            <picture>
+              <source media="(max-width: 480px)" data-srcset="images/input-form-fill.avif" width="400" type="image/avif"/>
+              <source media="(max-width: 480px)" data-srcset="images/input-form-fill.webp" width="400" type="image/webp"/>
+              <source data-srcset="images/input-form-fill.avif" width="400" height="162" type="image/avif"/>
+              <source data-srcset="images/input-form-fill.webp" width="400" height="162" type="image/webp"/>
+              <img data-src="images/input-form-fill.png" width="400" height="162" alt="{{FeatureDesc.SimpleInput}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-charts reversed">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.Charts}}</h2>
+            <div class="description"><p>{{FeatureDesc.Charts}}</p></div>
+          </div>
+          <div class="section-image wide">
+            <picture>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/chart.avif" width="552" type="image/avif"/>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/chart.webp" width="552" type="image/webp"/>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/chart.png" width="552"/>
+              <source data-srcset="images/chart.avif" type="image/avif"/>
+              <source data-srcset="images/chart.webp" type="image/webp"/>
+              <img data-src="images/chart.png" width="550" height="251" alt="{{Feature.Charts}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-am-pm bg-mint">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.AmPmDiary}}</h2>
+            <div class="description"><p>{{FeatureDesc.AmPmDiary}}</p></div>
+          </div>
+          <div class="section-image">
+            <picture>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/am-pm.avif" width="459" type="image/avif"/>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/am-pm.webp" width="459" type="image/webp"/>
+              <source media="(max-width: 480px)" data-srcset="images/mobile/am-pm.png" width="459"/>
+              <source data-srcset="images/am-pm.avif" type="image/avif"/>
+              <source data-srcset="images/am-pm.webp" type="image/webp"/>
+              <img data-src="images/am-pm.png" width="500" height="370" alt="{{Feature.AmPmDiary}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-export reversed">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.Export}}</h2>
+            <div class="description"><p>{{FeatureDesc.Export}}</p></div>
+          </div>
+          <div class="section-image">
+            <picture>
+              <source data-srcset="images/export.avif" width="1353" type="image/avif"/>
+              <source data-srcset="images/export.webp" width="1353" type="image/webp"/>
+              <img data-src="images/export.png" width="500" height="377" alt="{{Feature.Export}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-series bg-yellow">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.Series}}</h2>
+            <div class="description"><p>{{FeatureDesc.Series}}</p></div>
+          </div>
+          <div class="section-image narrow">
+            <picture>
+              <source data-srcset="images/series.avif" width="746" type="image/avif"/>
+              <source data-srcset="images/series.webp" width="746" type="image/webp"/>
+              <img data-src="images/series.png" width="400" height="296" alt="{{Feature.Series}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-history reversed">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.HistoricalInput}}</h2>
+            <div class="description"><p>{{FeatureDesc.HistoricalInput}}</p></div>
+          </div>
+          <div class="section-image narrow">
+            <picture>
+              <source data-srcset="images/historical-input.avif" width="621" type="image/avif"/>
+              <source data-srcset="images/historical-input.webp" width="621" type="image/webp"/>
+              <img data-src="images/historical-input.png" width="400" height="378" alt="{{Feature.HistoricalInput}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block section-onboarding bg-blue">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Feature.Onboarding}}</h2>
+            <div class="description">
+              <p>{{FeatureDesc.Onboarding}}</p>
+            </div>
+            <div class="onboarding-buttons">
+              <a id="start-button-at-bottom" class="start-button" href="/start">
+                {{StartInOnboarding}}
+              </a>
+            </div>
+          </div>
+          <div class="section-image narrow">
+            <picture>
+              <source data-srcset="images/devices.avif" width="400" type="image/avif"/>
+              <source data-srcset="images/devices.webp" width="400" type="image/webp"/>
+              <img data-src="images/devices.png" width="400" height="287" alt="{{Feature.Onboarding}}"/>
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="landing-section block bg-gray section-links">
+        <div class="block-content">
+          <div class="section-text">
+            <h2>{{Help}}</h2>
+            <div class="description help">
+            <span>
+              <img data-src="icons/seal-question.svg" alt="Icon" width="19" height="19"/>
+              <a class="doc-link" href="/{{lang}}/doc/faq.html" target="_self">
+                {{FAQ}}
+              </a>
+            </span>
+              <span>
+              <img data-src="icons/rocket-launch.svg" alt="Icon" width="19" height="19"/>
+              <a class="doc-link" href="/{{lang}}/doc/quick-start.html" target="_self">
+                {{QuickStart}}
+              </a>
+            </span>
+              <span>
+              <img data-src="icons/book-open-text.svg" alt="Icon" width="19" height="19"/>
+              <a class="doc-link" href="/{{lang}}/doc/users-guide.html" target="_self">
+                {{UsersGuide}}
+              </a>
+            </span>
+              <span>
+              <img data-src="icons/presentation-chart.svg" alt="Icon" width="19" height="19"/>
+              <a class="demo-link" href="/demo">
+                {{Demo}}
+              </a>
+            </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="landing-footer" class="block bg-gray" style="display: none">
+      <div class="block-content">
+        <a href="{{lang}}/legal/terms-of-use.html" target="_self">{{TermsOfUse}}</a>
+        <span class="strut">|</span>
+        <a href="{{lang}}/legal/privacy-policy.html" target="_self">{{PrivacyPolicy}}</a>
+      </div>
+    </footer>
+  </body>
+</html>

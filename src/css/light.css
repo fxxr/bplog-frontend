@@ -1,0 +1,89 @@
+.theme, .theme.light {
+    --color: black;
+    --color-secondary: var(--gray-600);
+    --color-subtle: var(--gray-400);
+    --color-disabled: hsl(0 0% 65%);
+
+    --background: white;
+
+    --button-success-color: var(--green-50);
+    --button-success-background: var(--green-800);
+
+    --button-info-color: var(--blue-50);
+    --button-info-background: var(--blue-900);
+
+    --h1-color: var(--red1);
+    --h2-color: var(--blue1);
+    --h3-color: var(--blue2);
+
+    --button-color: var(--dark-gray5);
+    --button-color-selected: var(--black);
+    --button-background: var(--blue-bg);
+    --button-border: 1px solid rgba(131, 177, 242, 0.75);
+
+    --button-primary-color: var(--light-gray5);
+    --button-primary-background: var(--blue1);
+    --button-primary-background-hover: var(--blue2);
+    --button-primary-background-disabled: var(--blue5);
+    --button-primary-border: 1px solid #1e5cb3;
+    --button-primary-border-disabled: 1px solid #547cb4;
+
+    --button-danger-color: var(--blood-color-dark);
+    --button-danger-color-selected: var(--blood-color-dark);
+    --button-danger-background: var(--red-bright);
+    --button-danger-border-color: rgba(138, 3, 3, 0.25);
+
+    --label-color: var(--gray-600);
+    --info-color: var(--blue-400);
+
+    --text-field-border-color: var(--gray-700);
+
+    --editor-background: #3E66B6;
+    --editor-background-lighter: #6585C5;
+    --editor-background-lighter-focused: #849DD1;
+    --editor-secondary-field-background: #ecf0f8;
+    --editor-title-color: rgba(255, 255, 255, 0.95);
+    --editor-main-color: white;
+    --editor-label-color: #ccc;
+    --editor-date-color: var(--light-gray3);
+    --editor-time-color: #bbb;
+    --editor-input-border: 2px solid #5f82c8;
+    --editor-input-border-focused: 2px solid #98afe2;
+    --editor-delete-button-color: rgba(255, 255, 255, 0.95);
+    --editor-checkbox: var(--light-gray1);
+    --editor-checkbox-checked: white;
+
+    --editor-button-bg: #a0b5de;
+    --editor-button-bg-hover: #b5c1de;
+    --editor-button-bg-primary: #c9d6f3;
+    --editor-button-bg-primary-hover: #dbe0f5;
+
+    --readings-border: 1px solid var(--gray-300);
+    --readings-header-background: var(--gray-100);
+    --readings-month-color: var(--gray1);
+    --readings-month-background: var(--gray-50);
+    --readings-date-color: #607d8b;
+    --readings-time-color: #99aeb8;
+    --readings-slash-color: #607d8b;
+
+    --status-message-color: var(--gray3);
+
+    --message-success-color: var(--green-900);
+    --message-success-background: var(--green-50);
+    --message-success-border: var(--green-200);
+
+    --message-info-color: var(--blue-900);
+    --message-info-background: var(--blue-50);
+    --message-info-border: var(--blue-200);
+
+    /*--error-message-color: #7f0000;*/
+    /*--error-message-background: #f2dede;*/
+    /*--error-message-border: 1px solid indianred;*/
+
+    --error-message-color: var(--red-900);
+    --error-message-background: var(--red-50);
+    --error-message-border: 1px solid var(--red-300);
+
+    --error-band-color: var(--red-bright);
+    --error-band-background: var(--red1);
+}

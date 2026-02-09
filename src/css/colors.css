@@ -1,0 +1,208 @@
+:root {
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-400: #9ca3af;
+    --gray-500: #6b7280;
+    --gray-600: #4b5563;
+    --gray-700: #374151;
+    --gray-800: #1f2937;
+    --gray-900: #111827;
+    --gray-950: #030712;
+
+    --red-50: #fef2f2;
+    --red-100: #fee2e2;
+    --red-200: #fecaca;
+    --red-300: #fca5a5;
+    --red-400: #f87171;
+    --red-500: #ef4444;
+    --red-600: #dc2626;
+    --red-700: #b91c1c;
+    --red-800: #991b1b;
+    --red-900: #7f1d1d;
+    --red-950: #450a0a;
+
+    --pink-50: #fdf2f8;
+    --pink-100: #fce7f3;
+    --pink-200: #fbcfe8;
+    --pink-300: #f9a8d4;
+    --pink-400: #f472b6;
+    --pink-500: #ec4899;
+    --pink-600: #db2777;
+    --pink-700: #be185d;
+    --pink-800: #9d174d;
+    --pink-900: #831843;
+    --pink-950: #500724;
+
+    --rose-50: #fff1f2;
+    --rose-100: #ffe4e6;
+    --rose-200: #fecdd3;
+    --rose-300: #fda4af;
+    --rose-400: #fb7185;
+    --rose-500: #f43f5e;
+    --rose-600: #e11d48;
+    --rose-700: #be123c;
+    --rose-800: #9f1239;
+    --rose-900: #881337;
+    --rose-950: #4c0519;
+
+    --amber-50: #fffbeb;
+    --amber-100: #fef3c7;
+    --amber-200: #fde68a;
+    --amber-300: #fcd34d;
+    --amber-400: #fbbf24;
+    --amber-500: #f59e0b;
+    --amber-600: #d97706;
+    --amber-700: #b45309;
+    --amber-800: #92400e;
+    --amber-900: #78350f;
+    --amber-950: #451a03;
+
+    --cyan-50: #ecfeff;
+    --cyan-100: #cffafe;
+    --cyan-200: #a5f3fc;
+    --cyan-300: #67e8f9;
+    --cyan-400: #22d3ee;
+    --cyan-500: #06b6d4;
+    --cyan-600: #0891b2;
+    --cyan-700: #0e7490;
+    --cyan-800: #155e75;
+    --cyan-900: #164e63;
+    --cyan-950: #083344;
+
+    --sky-50: #f0f9ff;
+    --sky-100: #e0f2fe;
+    --sky-200: #bae6fd;
+    --sky-300: #7dd3fc;
+    --sky-400: #38bdf8;
+    --sky-500: #0ea5e9;
+    --sky-600: #0284c7;
+    --sky-700: #0369a1;
+    --sky-800: #075985;
+    --sky-900: #0c4a6e;
+    --sky-950: #082f49;
+
+    --blue-50: #eff6ff;
+    --blue-100: #dbeafe;
+    --blue-200: #bfdbfe;
+    --blue-300: #93c5fd;
+    --blue-400: #60a5fa;
+    --blue-500: #3b82f6;
+    --blue-600: #2563eb;
+    --blue-700: #1d4ed8;
+    --blue-800: #1e40af;
+    --blue-900: #1e3a8a;
+    --blue-950: #172554;
+
+    --green-50: #f0fdf4;
+    --green-100: #dcfce7;
+    --green-200: #bbf7d0;
+    --green-300: #86efac;
+    --green-400: #4ade80;
+    --green-500: #22c55e;
+    --green-600: #16a34a;
+    --green-700: #15803d;
+    --green-800: #166534;
+    --green-900: #14532d;
+    --green-950: #052e16;
+
+    --emerald-50: #ecfdf5;
+    --emerald-100: #d1fae5;
+    --emerald-200: #a7f3d0;
+    --emerald-300: #6ee7b7;
+    --emerald-400: #34d399;
+    --emerald-500: #10b981;
+    --emerald-600: #059669;
+    --emerald-700: #047857;
+    --emerald-800: #065f46;
+    --emerald-900: #064e3b;
+    --emerald-950: #022c22;
+
+
+    --black: #111418;
+    --white: #ffffff;
+
+    --dark-gray1: #1C2127;
+    --dark-gray2: #252A31;
+    --dark-gray3: #2F343C;
+    --dark-gray4: #383E47;
+    --dark-gray5: #404854;
+
+    --gray1: #5F6B7C;
+    --gray2: #738091;
+    --gray3: #8F99A8;
+    --gray4: #ABB3BF;
+    --gray5: #C5CBD3;
+
+    --light-gray1: #D3D8DE;
+    --light-gray2: #DCE0E5;
+    --light-gray3: #E5E8EB;
+    --light-gray4: #EDEFF2;
+    --light-gray5: #F6F7F9;
+
+    --red1: #8e292c;
+    --red2: #ac2f33;
+    --red3: #cd4246;
+    --red4: #e76a6e;
+    --red5: #fa999c;
+    --red-bright: #fae1e2ff;
+    --blood-color: #8a0303;
+    --blood-color-dark: #460202;
+
+    --orange1: #77450D;
+    --orange2: #935610;
+    --orange3: #C87619;
+    --orange4: #EC9A3C;
+    --orange5: #FBB360;
+    --orange-bright: #ffd1a6;
+    --orange-bg: rgba(252, 224, 197, 0.55);
+
+    --yellow-bg: rgba(255, 251, 224, 0.8);
+
+    --emerald-bright: #ecfdf5;
+    --emerald-bg: #d1fae5;
+
+    --blue1: #184A90;
+    --blue2: #215DB0;
+    --blue3: #2D72D2;
+    --blue4: #4C90F0;
+    --blue5: #8ABBFF;
+    --blue-bg: #dceaff;
+
+    --sky-bg: #bae6fd;
+    --sky-bright: #e0f2fe;
+
+    --platinum-rgb: 226, 226, 223;
+    --timberwolf-rgb: 210, 210, 207;
+    --champagne-pink-rgb: 226, 207, 196;
+    --champagne-pink-2-rgb: 247, 217, 196;
+    --champagne-pink-2-light-rgb: 249, 228, 214;
+    --champagne-pink-2-lighter-rgb: 251, 236, 225;
+    --dutch-white-rgb: 250, 237, 203;
+    --dutch-white-light-rgb: 251, 242, 218;
+    --mint-green-rgb: 201, 228, 222;
+    --columbia-blue-rgb: 198, 222, 241;
+    --columbia-blue-light-rgb: 215, 232, 245;
+    --columbia-blue-lighter-rgb: 226, 238, 248;
+    --thistle-rgb: 219, 205, 240;
+    --thistle-light-rgb: 230, 220, 244;
+    --fairy-tale-rgb: 242, 198, 222;
+    --tea-rose-red-rgb: 249, 198, 201;
+    --platinum: rgb(var(--platinum-rgb));
+    --timberwolf: rgb(var(--timberwolf-rgb));
+    --champagne-pink: rgb(var(--champagne-pink-rgb));
+    --champagne-pink-2: rgb(var(--champagne-pink-2-rgb));
+    --champagne-pink-2-light: rgb(var(--champagne-pink-2-light-rgb));
+    --champagne-pink-2-lighter: rgb(var(--champagne-pink-2-lighter-rgb));
+    --dutch-white: rgb(var(--dutch-white-rgb));
+    --dutch-white-light: rgb(var(--dutch-white-light-rgb));
+    --mint-green: rgb(var(--mint-green-rgb));
+    --columbia-blue: rgb(var(--columbia-blue-rgb));
+    --columbia-blue-light: rgb(var(--columbia-blue-light-rgb));
+    --columbia-blue-lighter: rgb(var(--columbia-blue-lighter-rgb));
+    --thistle: rgb(var(--thistle-rgb));
+    --thistle-light: rgb(var(--thistle-light-rgb));
+    --fairy-tale: rgb(var(--fairy-tale-rgb));
+    --tea-rose-red: rgb(var(--tea-rose-red-rgb));
+}

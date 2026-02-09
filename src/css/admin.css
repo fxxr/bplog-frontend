@@ -1,0 +1,187 @@
+:root {
+    --log-font-size: 1rem;
+    --log-table-border: 1px solid #c9d6f3;
+    --log-table-header-background: var(--blue-bg);
+    --log-table-cell-padding: 6px 8px 5px;
+
+    --indicator-font-size: 4rem;
+    --indicator-title-font-size: var(--font-size-medium);
+    --indicator-font-size-mobile: 2.5rem;
+    --indicator-title-font-size-mobile: var(--font-size);
+    --indicator-border-radius: 6px;
+
+    --indicator-registrations-color: var(--sky-900);
+    --indicator-registrations-background-color: var(--sky-50);
+    --indicator-registrations-border-color: var(--sky-200);
+    --indicator-registrations-title-color: var(--sky-800);
+    --indicator-registrations-title-background-color: var(--sky-100);
+
+    --indicator-referrals-color: var(--amber-900);
+    --indicator-referrals-background-color: var(--amber-50);
+    --indicator-referrals-border-color: var(--amber-200);
+    --indicator-referrals-title-color: var(--amber-800);
+    --indicator-referrals-title-background-color: var(--amber-100);
+
+    --indicator-visits-color: var(--gray-900);
+    --indicator-visits-background-color: var(--gray-50);
+    --indicator-visits-border-color: var(--gray-200);
+    --indicator-visits-title-color: var(--gray-700);
+    --indicator-visits-title-background-color: var(--gray-100);
+
+    --indicator-payments-color: var(--emerald-900);
+    --indicator-payments-background-color: var(--emerald-50);
+    --indicator-payments-border-color: var(--emerald-200);
+    --indicator-payments-title-color: var(--emerald-800);
+    --indicator-payments-title-background-color: var(--emerald-100);
+
+    --indicator-errors-color: var(--pink-900);
+    --indicator-errors-background-color: var(--pink-50);
+    --indicator-errors-border-color: var(--pink-200);
+    --indicator-errors-title-color: var(--pink-800);
+    --indicator-errors-title-background-color: var(--pink-100);
+}
+
+.log-table {
+    width: 100%;
+    font-size: var(--log-font-size);
+    --virtual-table-header-background: var(--blue-bg);
+}
+
+.registration-table {
+    --virtual-table-header-background: var(--emerald-50);
+}
+
+.activity-table {
+    --virtual-table-header-background: var(--sky-bright);
+}
+
+.error-table {
+    --virtual-table-header-background: var(--red-bright);
+}
+
+.stack-link {
+    font-size: 1rem;
+}
+
+.stack-trace {
+    padding-right: 50px;
+}
+
+.menu-item.errors.selected {
+    color: var(--h1-color);
+    border-bottom-color: var(--h1-color);
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+
+    & h2 {
+        font-size: var(--font-size-extra-large);
+        margin-bottom: 20px;
+    }
+
+    & h2:not(:first-child) {
+        margin-top: 20px;
+    }
+}
+
+.dashboard-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    .mobile-container & {
+        display: grid;
+        grid-auto-rows: auto;
+        grid-template-columns: repeat(auto-fit, minmax(100px, 30.6%));
+    }
+}
+
+.indicator {
+    display: flex;
+    flex-direction: column;
+    border-radius: 7px;
+    aspect-ratio: 0.8;
+    position: relative;
+    min-width: 200px;
+    color: var(--indicator-color);
+    background-color: var(--indicator-background-color);
+    border: 1px solid var(--indicator-title-background-color);
+
+    .mobile-container & {
+        min-width: 100px;
+        flex: 1 0 26%;
+        white-space: nowrap;
+    }
+
+    & h3 {
+        color: var(--indicator-title-color);
+        background-color: var(--indicator-title-background-color);
+        font-size: var(--indicator-title-font-size);
+        border-radius: var(--indicator-border-radius) var(--indicator-border-radius) 0 0;
+        border: 1px solid var(--indicator-border-color);
+        padding: 5px 7px 6px 7px;
+        margin: -1px;
+    }
+
+    .mobile-container & h3 {
+        font-size: var(--indicator-title-font-size-mobile);
+    }
+
+    & .indicator-container {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+    }
+
+    & .indicator-value {
+        font-size: var(--indicator-font-size);
+    }
+
+    .mobile-container & .indicator-value {
+        font-size: var(--indicator-font-size-mobile);
+    }
+
+    &.indicator-registrations {
+        --indicator-color: var(--indicator-registrations-color);
+        --indicator-background-color: var(--indicator-registrations-background-color);
+        --indicator-border-color: var(--indicator-registrations-border-color);
+        --indicator-title-color: var(--indicator-registrations-title-color);
+        --indicator-title-background-color: var(--indicator-registrations-title-background-color);
+    }
+
+    &.indicator-visits {
+        --indicator-color: var(--indicator-visits-color);
+        --indicator-background-color: var(--indicator-visits-background-color);
+        --indicator-border-color: var(--indicator-visits-border-color);
+        --indicator-title-color: var(--indicator-visits-title-color);
+        --indicator-title-background-color: var(--indicator-visits-title-background-color);
+    }
+
+    &.indicator-errors {
+        --indicator-color: var(--indicator-errors-color);
+        --indicator-background-color: var(--indicator-errors-background-color);
+        --indicator-border-color: var(--indicator-errors-border-color);
+        --indicator-title-color: var(--indicator-errors-title-color);
+        --indicator-title-background-color: var(--indicator-errors-title-background-color);
+    }
+
+    &.indicator-referrals {
+        --indicator-color: var(--indicator-referrals-color);
+        --indicator-background-color: var(--indicator-referrals-background-color);
+        --indicator-border-color: var(--indicator-referrals-border-color);
+        --indicator-title-color: var(--indicator-referrals-title-color);
+        --indicator-title-background-color: var(--indicator-referrals-title-background-color);
+    }
+
+    &.indicator-payments {
+        --indicator-color: var(--indicator-payments-color);
+        --indicator-background-color: var(--indicator-payments-background-color);
+        --indicator-border-color: var(--indicator-payments-border-color);
+        --indicator-title-color: var(--indicator-payments-title-color);
+        --indicator-title-background-color: var(--indicator-payments-title-background-color);
+    }
+}
